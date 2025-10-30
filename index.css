@@ -1,0 +1,76 @@
+html,body{
+    margin: 0;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+}
+:focus{
+    outline: none;
+}
+section{
+    height: 100%;
+    overflow: auto;
+    background: linear-gradient(135deg, #416e86, #5d7e8d);
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.leftPanel{
+    width: 400px;
+}
+.rightPanel{
+    background-color: white;
+    color: black;
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.leftPanel h1{
+    font-size: 40pt;
+}
+.leftPanel p{
+    font-size: 20pt;
+}
+.rightPanel .caption{
+   margin-top: 10px;
+}
+.rightPanel input{
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.rightPanel .fpassword{
+    margin-top: 10px;
+    text-align: right;
+}.rightPanel .fpassword span{
+    color: dodgerblue;
+    cursor: pointer;
+}
+.rightPanel .fpassword span:hover{
+    color:rgb(2, 75, 130);
+} 
+.rightPanel button{
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+    background-color: dodgerblue;
+    color: white;
+    margin-top: 10px;
+}
+.rightPanel button:hover{
+    background: dodgerblue
+}
+.rightPanel .signup{
+    margin-top: 25px;
+}
+.rightPanel .signup span{
+    color: dodgerblue;
+    cursor: pointer;
+}
+.rightPanel .signup span:hover{
+    color:rgb(2, 75, 130);
+}
